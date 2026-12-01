@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KapiToshka — локальные измерения</title>
+<style>
+:root{color-scheme:light;--paper:#edf3f8;--surface:#fff;--ink:#192c3c;--muted:#506576;--line:#bdcdda;--accent:#165b91;--error:#9a2525;font:16px/1.55 "Segoe UI",Arial,sans-serif;scrollbar-color:var(--muted) var(--paper);scrollbar-gutter:stable}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}main{max-width:1140px;margin:48px auto;padding:0 24px 48px}h1{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:8px 0 18px;letter-spacing:-.03em}.label{font:600 13px/1.4 Consolas,monospace;color:var(--accent)}p{max-width:78ch}button{font:600 15px "Segoe UI",sans-serif;color:white;background:var(--accent);border:2px solid var(--accent);border-radius:5px;min-width:220px;min-height:44px;padding:10px 18px;cursor:pointer}button:hover{background:#10476f}button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}button:disabled{opacity:.6;cursor:wait}#status{min-height:3.2em;color:var(--muted);margin:16px 0}.error{color:var(--error)!important}.table-wrap{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:6px}table{border-collapse:collapse;width:100%;table-layout:fixed}caption{text-align:left;font-weight:600;padding:16px}th,td{text-align:left;vertical-align:top;padding:12px 16px;border-top:1px solid var(--line);overflow-wrap:anywhere}thead{background:#dce9f3}th:first-child{width:24%}td{font:13px/1.55 Consolas,monospace}small{display:block;color:var(--muted);margin-top:20px}::-webkit-scrollbar{width:12px;height:12px}::-webkit-scrollbar-track{background:var(--paper)}::-webkit-scrollbar-thumb{background:var(--muted);border:3px solid var(--paper);border-radius:8px}::-webkit-scrollbar-thumb:hover{background:var(--accent)}@media(max-width:600px){main{margin-top:24px;padding-inline:14px}th,td{padding:9px 8px}table{font-size:13px}td{font-size:12px}}@media(forced-colors:active){button{border:2px solid ButtonText}.table-wrap,th,td{border-color:CanvasText}}@media(prefers-reduced-motion:reduce){button:active{transform:none}}
+</style>
+<main>
+  <div class="label">KapiToshka / localhost QA</div>
+  <h1>Что видит тестовая страница</h1>
+  <p>Нативные значения браузера и явно обозначенные тестовые данные. Стенд не меняет браузерные API, не воспроизводит звук и отправляет отчёт только этому локальному серверу.</p>
+  <button id="measure" type="button" disabled>Повторить измерение</button>
+  <p id="status" role="status" aria-live="polite">Подготовка измерений…</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Измеренные и синтетические значения</caption>
+      <thead><tr><th scope="col">Поле</th><th scope="col">Нативное значение</th><th scope="col">Тестовое значение / источник</th></tr></thead>
+      <tbody id="values"></tbody>
+    </table>
+  </div>
+  <small>Синтетические значения доступны только тестовому API этой страницы. Это не проверка маскировки и не эмуляция железа для других сайтов.</small>
+</main>
+<script src="./probe.js" defer></script>
+</html>

@@ -1,0 +1,12 @@
+﻿{
+  "clean": {
+    "proxy": "direct",
+    "fresh": true
+  },
+  "browser-1": {
+    "proxy": "direct"
+  },
+  "browser-2": {
+    "proxy": "direct"
+  }
+}

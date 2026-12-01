@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.env
+!.env.example
+!.env.*.example
+
+# Local configs that may contain tokens, cookies or credentials
+config.json
+nekto-client/config.json
+cookies.txt
+*.session
+*.secret
+
+# ---------------------------------------------------------------------------
+# Runtime data (private: users, hashes, audit, recordings, browser profiles)
+# ---------------------------------------------------------------------------
+/data/
+/logs/
+/profiles/
+/recordings/
+/nekto-client/logs/
+/screenshots/
+/stand/output/
+.chrome-lite/
+chrome-lite/logs/
+/tmp/
+
+# ---------------------------------------------------------------------------
+# Tooling, caches and virtual environments
+# ---------------------------------------------------------------------------
+/.tools/
+/.venv/
+/.venv-*/
+/venv/
+/ENV/
+/env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+.npm/
+playwright-report/
+test-results/
+
+# ---------------------------------------------------------------------------
+# Logs and temporary files
+# ---------------------------------------------------------------------------
+*.log
+*.jsonl
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Local databases and generated artifacts
+# ---------------------------------------------------------------------------
+*.sqlite-shm
+*.sqlite-wal
+*.pid
+*.lock
+
+# Keep the vendored captcha database that ships with the extension
+!extension/db/captcha.sqlite

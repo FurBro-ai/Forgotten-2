@@ -1,0 +1,19 @@
+{
+  "name": "NektoBridge — голосовой мост Nekto.me",
+  "short_name": "NektoBridge",
+  "description": "Панель управления голосовым мостом Nekto.me без Discord.",
+  "lang": "ru",
+  "start_url": "/#/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1016",
+  "theme_color": "#0b1016",
+  "icons": [
+    {
+      "src": "/static/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

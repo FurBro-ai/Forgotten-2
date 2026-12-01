@@ -1,0 +1,28 @@
+{
+  "token": "<authToken из localStorage[\"storage_v2\"] → user.authToken>",
+  "user_agent": "<navigator.userAgent того же браузера, целиком>",
+  "server": "https://im.nekto.me",
+  "socket_path": "/socket.io",
+  "timezone": "Europe/Moscow",
+  "locale": "ru",
+  "log_dir": "logs",
+  "search_timeout": 90,
+  "search": {
+    "topic": "communication",
+    "my_sex": "m",
+    "my_age": "22-25",
+    "wish_sexes": ["f"],
+    "wish_ages": ["18-21"]
+  },
+  "timeouts": {
+    "connect": 20,
+    "auth": 20,
+    "search": 180,
+    "send": 15
+  },
+  "reconnect": {
+    "attempts": 5,
+    "base_delay": 2,
+    "max_delay": 30
+  }
+}

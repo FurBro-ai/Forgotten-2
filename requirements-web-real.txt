@@ -1,0 +1,5 @@
+# Веб-панель в боевом режиме (Playwright + аудио).
+# Discord-библиотеки нужны только потому, что их импортирует старый движок
+# main.py; вход, панель и голос Discord не используют.
+-r requirements-web.txt
+-r requirements.txt

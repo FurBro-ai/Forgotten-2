@@ -93,8 +93,10 @@ async def panel_and_owner(directory):
             await modal.on_submit(owner)
             assert owner.followup.send.call_args.args[0] == main.PANEL_ACTION_FAILED
         commands = bot.tree.get_commands()
-        assert {c.name for c in commands} == {'admin', 'панель', 'подключить', 'управление'}
+        assert {c.name for c in commands} == {'admin', 'about', 'панель', 'подключить', 'управление'}
         for command in commands:
+            if command.name == 'about':
+                continue
             denied = interaction(guild, 7)
             denied.client = bot
             await command.callback(denied)

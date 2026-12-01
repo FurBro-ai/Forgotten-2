@@ -306,8 +306,9 @@ async def permissions_and_controller(directory):
     assert not main.control_allowed(interaction)
     controller = access.create_controller(service.fleet)
     commands = controller.tree.get_commands()
-    assert {c.name for c in commands} == {'admin', 'панель', 'подключить', 'управление'}
-    assert all(c.default_permissions.administrator for c in commands)
+    assert {c.name for c in commands} == {'admin', 'about', 'панель', 'подключить', 'управление'}
+    assert all(c.default_permissions.administrator for c in commands if c.name != 'about')
+    assert next(c for c in commands if c.name == 'about').default_permissions is None
     assert controller.intents.members
     assert not hasattr(controller, 'operation_lock')
     await controller.close()
@@ -363,7 +364,7 @@ async def separate_main_and_voice(directory):
         assert fleet.controller is not None and fleet.trials.bot is fleet.controller
         assert all(not bot.primary and not bot.tree.get_commands() for bot in bots)
         assert len(fleet.entries) == 3
-        assert {c.name for c in fleet.controller.tree.get_commands()} == {'admin', 'панель', 'подключить', 'управление'}
+        assert {c.name for c in fleet.controller.tree.get_commands()} == {'admin', 'about', 'панель', 'подключить', 'управление'}
         await fleet.controller.close()
     for bot in bots:
         await bot.close()

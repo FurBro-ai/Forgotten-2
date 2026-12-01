@@ -1,5 +1,8 @@
 # Forgotten-2
 
+[![CI](https://github.com/FurBro-ai/Forgotten-2/actions/workflows/ci.yml/badge.svg)](https://github.com/FurBro-ai/Forgotten-2/actions/workflows/ci.yml)
+[![License: F2CL 1.0](https://img.shields.io/badge/license-F2CL%201.0-blue.svg)](LICENSE)
+
 **Forgotten-2** — Discord-бот и браузерный мост для голосового чата [Nekto.me](https://nekto.me).
 
 Проект запускает один или несколько настоящих браузеров, передаёт их звук в голосовые каналы Discord и записывает разговоры. Все основные настройки и управление доступом выполняются через панели Discord. Дополнительно доступна веб-панель без Discord.

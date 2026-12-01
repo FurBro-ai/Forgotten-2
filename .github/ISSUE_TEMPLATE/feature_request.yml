@@ -1,0 +1,35 @@
+name: Feature request
+description: Предложить улучшение Forgotten-2
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу это решает?
+      description: Опишите проблему или сценарий использования.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предлагаемое решение
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Какие ещё варианты вы рассматривали?
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Область
+      options:
+        - label: Discord-бот / панели
+        - label: Браузерный мост / Playwright
+        - label: Звук / запись
+        - label: Прокси / отпечатки
+        - label: Веб-панель
+        - label: Документация
+        - label: Другое
